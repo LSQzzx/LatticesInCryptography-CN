@@ -1,0 +1,27 @@
+\usepackage[amsmath,amsthm,thmmarks,hyperref]{ntheorem}
+
+\RequirePackage{thmtools}           % load after ntheorem
+
+\declaretheorem[numberwithin=section]{theorem}
+
+\declaretheorem[sibling=theorem,style=plain]
+        {lemma,corollary,proposition,claim,fact,maintheorem}
+
+\declaretheorem[sibling=theorem,style=definition]
+        {definition,conjecture,construction,assumption}
+
+\declaretheorem[sibling=theorem,style=remark]
+        {remark,example,note}
+
+% teach zref-clever these names
+
+\zcRefTypeSetup{claim}{Name-sg=Claim,Name-pl=Claims,name-sg=claim,name-pl=claims}
+\zcRefTypeSetup{fact}{Name-sg=Fact,Name-pl=Facts,name-sg=fact,name-pl=facts}
+\zcRefTypeSetup{maintheorem}{Name-sg=Main Theorem,Name-pl=Main
+Theorems,name-sg=main theorem,name-pl=main theorems}
+\zcRefTypeSetup{conjecture}{Name-sg=Conjecture,Name-pl=Conjectures,name-sg=conjecture,name-pl=conjectures}
+\zcRefTypeSetup{construction}{Name-sg=Construction,Name-pl=Constructions,name-sg=construction,name-pl=constructions}
+\zcRefTypeSetup{assumption}{Name-sg=Assumption,Name-pl=Assumptions,name-sg=assumption,name-pl=assumptions}
+
+% equation numbering style
+\numberwithin{equation}{section}
